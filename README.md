@@ -25,7 +25,7 @@ The robotic arm consists of two rigid links connected by revolute joints and ope
 
 ## Project Demonstration
 
-The following animation shows the simulated 2-link robotic manipulator.
+The following animation shows the simulated 2-link robotic manipulator. (uncontrolled)
 
 ![Robotic Arm Animation](robotic_arm_animation.gif)
 
