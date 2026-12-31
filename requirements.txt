@@ -1,0 +1,5 @@
+numpy
+scipy
+matplotlibnumpy
+scipy
+matplotlib
